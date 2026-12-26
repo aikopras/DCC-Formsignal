@@ -1,0 +1,10 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+  <qresource prefix="/">
+    <file>PoM-Formsignal-icon.png</file>
+    <file>one-arm-hp0.png</file>
+    <file>one-arm-45.png</file>
+    <file>two-arms-hp0.png</file>
+    <file>two-arms-45.png</file>
+  </qresource>
+</RCC>

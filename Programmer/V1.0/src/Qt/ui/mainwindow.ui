@@ -1,0 +1,409 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>850</width>
+    <height>671</height>
+   </rect>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>850</width>
+     <height>671</height>
+    </rect>
+   </property>
+   <widget class="QLabel" name="label1">
+    <property name="geometry">
+     <rect>
+      <x>8</x>
+      <y>69</y>
+      <width>196</width>
+      <height>18</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Semaphore DCC address</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignHCenter|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="address">
+    <property name="geometry">
+     <rect>
+      <x>80</x>
+      <y>94</y>
+      <width>54</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignHCenter|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="addressRange">
+    <property name="geometry">
+     <rect>
+      <x>140</x>
+      <y>98</y>
+      <width>60</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string notr="true">1..1024</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label2">
+    <property name="geometry">
+     <rect>
+      <x>5</x>
+      <y>136</y>
+      <width>118</width>
+      <height>14</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Decoder address:</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignVCenter</set>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="QLabel" name="decoderAddress">
+    <property name="geometry">
+     <rect>
+      <x>130</x>
+      <y>136</y>
+      <width>75</width>
+      <height>14</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string />
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label3">
+    <property name="geometry">
+     <rect>
+      <x>5</x>
+      <y>156</y>
+      <width>118</width>
+      <height>14</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>PoM (loco) address:</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignVCenter</set>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="QLabel" name="pomAddress">
+    <property name="geometry">
+     <rect>
+      <x>130</x>
+      <y>156</y>
+      <width>75</width>
+      <height>14</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string />
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label4">
+    <property name="geometry">
+     <rect>
+      <x>5</x>
+      <y>176</y>
+      <width>118</width>
+      <height>14</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Outputs:</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignVCenter</set>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="QLabel" name="outputs">
+    <property name="geometry">
+     <rect>
+      <x>130</x>
+      <y>176</y>
+      <width>75</width>
+      <height>14</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string />
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label5">
+    <property name="geometry">
+     <rect>
+      <x>8</x>
+      <y>214</y>
+      <width>196</width>
+      <height>14</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Last set with this program:</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignHCenter|Qt::AlignVCenter</set>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lastSet">
+    <property name="geometry">
+     <rect>
+      <x>8</x>
+      <y>232</y>
+      <width>196</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string />
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignHCenter|Qt::AlignVCenter</set>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="Line" name="line5">
+    <property name="geometry">
+     <rect>
+      <x>17</x>
+      <y>308</y>
+      <width>174</width>
+      <height>4</height>
+     </rect>
+    </property>
+    <property name="orientation">
+     <enum>Qt::Horizontal</enum>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label6">
+    <property name="geometry">
+     <rect>
+      <x>8</x>
+      <y>318</y>
+      <width>196</width>
+      <height>18</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Find decoder</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignHCenter|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="ledOn">
+    <property name="geometry">
+     <rect>
+      <x>56</x>
+      <y>339</y>
+      <width>96</width>
+      <height>32</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>LED ON</string>
+    </property>
+   </widget>
+   <widget class="Line" name="line6">
+    <property name="geometry">
+     <rect>
+      <x>17</x>
+      <y>519</y>
+      <width>174</width>
+      <height>4</height>
+     </rect>
+    </property>
+    <property name="orientation">
+     <enum>Qt::Horizontal</enum>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label7">
+    <property name="geometry">
+     <rect>
+      <x>8</x>
+      <y>533</y>
+      <width>196</width>
+      <height>18</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Restart decoder</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignHCenter|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="buttonRestart">
+    <property name="geometry">
+     <rect>
+      <x>51</x>
+      <y>554</y>
+      <width>106</width>
+      <height>32</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>RESTART</string>
+    </property>
+   </widget>
+   <widget class="QTabWidget" name="windowTabs">
+    <property name="geometry">
+     <rect>
+      <x>208</x>
+      <y>6</y>
+      <width>628</width>
+      <height>590</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="Line" name="line2">
+    <property name="geometry">
+     <rect>
+      <x>13</x>
+      <y>600</y>
+      <width>824</width>
+      <height>4</height>
+     </rect>
+    </property>
+    <property name="orientation">
+     <enum>Qt::Horizontal</enum>
+    </property>
+   </widget>
+   <widget class="QProgressBar" name="progressIndicator">
+    <property name="geometry">
+     <rect>
+      <x>214</x>
+      <y>612</y>
+      <width>60</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="maximum">
+     <number>0</number>
+    </property>
+    <property name="textVisible">
+     <bool>false</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="connectionStatus">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>608</y>
+      <width>530</width>
+      <height>14</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string />
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignVCenter</set>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+     </font>
+    </property>
+   </widget>
+   <widget class="QLabel" name="sendStatus">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>626</y>
+      <width>530</width>
+      <height>14</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string />
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignVCenter</set>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>8</pointsize>
+     </font>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources />
+ <connections />
+</ui>

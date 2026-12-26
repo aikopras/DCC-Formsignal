@@ -1,0 +1,500 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>PreferencesDialog</class>
+ <widget class="QDialog" name="PreferencesDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>700</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Preferences</string>
+  </property>
+  <widget class="QLabel" name="label1">
+   <property name="geometry">
+    <rect>
+     <x>106</x>
+     <y>8</y>
+     <width>500</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Settings for the Lenz LAN-USB Interface</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <bold>true</bold>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label2">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>42</y>
+     <width>330</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>IP address for sending:</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignRight|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="ipAddress">
+   <property name="geometry">
+    <rect>
+     <x>360</x>
+     <y>40</y>
+     <width>240</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label3">
+   <property name="geometry">
+    <rect>
+     <x>360</x>
+     <y>68</y>
+     <width>338</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Factory default: 192.168.0.200</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label4">
+   <property name="geometry">
+    <rect>
+     <x>360</x>
+     <y>84</y>
+     <width>338</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>My own: 192.168.24.211 (locos), 192.168.24.212 (accessories)</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label5">
+   <property name="geometry">
+    <rect>
+     <x>106</x>
+     <y>120</y>
+     <width>500</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Saved settings of the signals</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <bold>true</bold>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label6">
+   <property name="geometry">
+    <rect>
+     <x>4</x>
+     <y>152</y>
+     <width>96</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Directory:</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignRight|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="dataDirectory">
+   <property name="geometry">
+    <rect>
+     <x>106</x>
+     <y>150</y>
+     <width>404</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="chooseDataDirectory">
+   <property name="geometry">
+    <rect>
+     <x>518</x>
+     <y>146</y>
+     <width>80</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Choose...</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="defaultDataDirectory">
+   <property name="geometry">
+    <rect>
+     <x>604</x>
+     <y>146</y>
+     <width>86</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Default</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label7">
+   <property name="geometry">
+    <rect>
+     <x>106</x>
+     <y>178</y>
+     <width>585</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Empty: the default directory of the program.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="dataFileName">
+   <property name="geometry">
+    <rect>
+     <x>106</x>
+     <y>194</y>
+     <width>585</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label8">
+   <property name="geometry">
+    <rect>
+     <x>106</x>
+     <y>230</y>
+     <width>500</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Settings for the logfile of the XpressNet library</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <bold>true</bold>
+    </font>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="logErrors">
+   <property name="geometry">
+    <rect>
+     <x>18</x>
+     <y>260</y>
+     <width>100</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Errors</string>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="logWarnings">
+   <property name="geometry">
+    <rect>
+     <x>128</x>
+     <y>260</y>
+     <width>150</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Warnings</string>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="logHexMessages">
+   <property name="geometry">
+    <rect>
+     <x>290</x>
+     <y>260</y>
+     <width>140</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Hex messages</string>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="logDetails">
+   <property name="geometry">
+    <rect>
+     <x>440</x>
+     <y>260</y>
+     <width>100</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Details</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label9">
+   <property name="geometry">
+    <rect>
+     <x>4</x>
+     <y>296</y>
+     <width>96</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Directory:</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignRight|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="logDirectory">
+   <property name="geometry">
+    <rect>
+     <x>106</x>
+     <y>294</y>
+     <width>404</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="chooseLogDirectory">
+   <property name="geometry">
+    <rect>
+     <x>518</x>
+     <y>290</y>
+     <width>80</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Choose...</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="defaultLogDirectory">
+   <property name="geometry">
+    <rect>
+     <x>604</x>
+     <y>290</y>
+     <width>86</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Default</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label10">
+   <property name="geometry">
+    <rect>
+     <x>106</x>
+     <y>322</y>
+     <width>585</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Empty: the default directory of the XpressNet library. Connection messages are always logged.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="logFileName">
+   <property name="geometry">
+    <rect>
+     <x>106</x>
+     <y>338</y>
+     <width>585</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label11">
+   <property name="geometry">
+    <rect>
+     <x>4</x>
+     <y>382</y>
+     <width>96</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Language:</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignRight|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="comboLanguage">
+   <property name="geometry">
+    <rect>
+     <x>106</x>
+     <y>378</y>
+     <width>160</width>
+     <height>28</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label12">
+   <property name="geometry">
+    <rect>
+     <x>280</x>
+     <y>384</y>
+     <width>400</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Used after restarting the program.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label13">
+   <property name="geometry">
+    <rect>
+     <x>18</x>
+     <y>436</y>
+     <width>660</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Press Return after changing a value.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label14">
+   <property name="geometry">
+    <rect>
+     <x>18</x>
+     <y>452</y>
+     <width>660</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>New values are used the next time the program connects to the Lenz interface.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label15">
+   <property name="geometry">
+    <rect>
+     <x>18</x>
+     <y>468</y>
+     <width>660</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>If the program is already connected, restart it to use the new values.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+ </widget>
+ <resources />
+ <connections />
+</ui>

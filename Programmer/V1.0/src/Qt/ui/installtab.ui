@@ -1,0 +1,656 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>InstallTab</class>
+ <widget class="QWidget" name="InstallTab">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>605</width>
+    <height>550</height>
+   </rect>
+  </property>
+  <widget class="QLabel" name="label1">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>12</y>
+     <width>154</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>1. DCC address</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <bold>true</bold>
+    </font>
+   </property>
+  </widget>
+  <widget class="QSpinBox" name="addressNew">
+   <property name="geometry">
+    <rect>
+     <x>176</x>
+     <y>9</y>
+     <width>74</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <property name="minimum">
+    <number>1</number>
+   </property>
+   <property name="maximum">
+    <number>1021</number>
+   </property>
+   <property name="singleStep">
+    <number>4</number>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignHCenter|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="buttonAddressSet">
+   <property name="geometry">
+    <rect>
+     <x>264</x>
+     <y>6</y>
+     <width>100</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SET</string>
+   </property>
+   <property name="toolTip">
+    <string>Connect only one new decoder at a time: all decoders without address take this address</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label2">
+   <property name="geometry">
+    <rect>
+     <x>176</x>
+     <y>38</y>
+     <width>415</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Only for a new decoder: the red LED flashes slowly.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="Line" name="line1">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>62</y>
+     <width>565</width>
+     <height>4</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label3">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>78</y>
+     <width>154</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>2. Fasten the wire</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <bold>true</bold>
+    </font>
+   </property>
+  </widget>
+  <widget class="QComboBox" name="comboSignalType">
+   <property name="geometry">
+    <rect>
+     <x>176</x>
+     <y>74</y>
+     <width>350</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <item>
+    <property name="text">
+     <string>1 arm (Hp0 / Hp1)</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>2 coupled arms, 1 motor (Hp0 / Hp2)</string>
+    </property>
+   </item>
+   <item>
+    <property name="text">
+     <string>2 arms, 2 motors (Hp0 / Hp1 / Hp2)</string>
+    </property>
+   </item>
+  </widget>
+  <widget class="QLabel" name="pictureHp0">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>106</y>
+     <width>110</width>
+     <height>128</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label4">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>234</y>
+     <width>110</width>
+     <height>18</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string notr="true">Hp0</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignHCenter|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label5">
+   <property name="geometry">
+    <rect>
+     <x>176</x>
+     <y>116</y>
+     <width>20</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>a.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="textLoosen">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>116</y>
+     <width>405</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label6">
+   <property name="geometry">
+    <rect>
+     <x>176</x>
+     <y>146</y>
+     <width>20</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>b.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="textZero">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>146</y>
+     <width>405</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="buttonZeroPoint">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>168</y>
+     <width>180</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>TO ZERO POINT</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label7">
+   <property name="geometry">
+    <rect>
+     <x>176</x>
+     <y>208</y>
+     <width>20</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>c.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="textHold">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>208</y>
+     <width>405</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label8">
+   <property name="geometry">
+    <rect>
+     <x>176</x>
+     <y>234</y>
+     <width>20</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>d.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="textTighten">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>234</y>
+     <width>405</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="Line" name="line2">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>262</y>
+     <width>565</width>
+     <height>4</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label9">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>278</y>
+     <width>154</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>3. Adjust to 45°</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <bold>true</bold>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="picture45">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>302</y>
+     <width>110</width>
+     <height>128</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="aspect45">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>430</y>
+     <width>110</width>
+     <height>18</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignHCenter|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label10">
+   <property name="geometry">
+    <rect>
+     <x>176</x>
+     <y>278</y>
+     <width>20</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>a.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="textAdjust">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>278</y>
+     <width>405</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="strokeMinus">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>304</y>
+     <width>32</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string notr="true">-</string>
+   </property>
+   <property name="autoRepeat">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QSlider" name="strokeSlider">
+   <property name="geometry">
+    <rect>
+     <x>236</x>
+     <y>310</y>
+     <width>280</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+   <property name="minimum">
+    <number>200</number>
+   </property>
+   <property name="maximum">
+    <number>800</number>
+   </property>
+   <property name="pageStep">
+    <number>10</number>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="strokePlus">
+   <property name="geometry">
+    <rect>
+     <x>524</x>
+     <y>304</y>
+     <width>32</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string notr="true">+</string>
+   </property>
+   <property name="autoRepeat">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label11">
+   <property name="geometry">
+    <rect>
+     <x>176</x>
+     <y>350</y>
+     <width>20</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>b.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="buttonInstallTabSet">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>344</y>
+     <width>100</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>SET</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="textAfterSet">
+   <property name="geometry">
+    <rect>
+     <x>306</x>
+     <y>350</y>
+     <width>295</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label12">
+   <property name="geometry">
+    <rect>
+     <x>176</x>
+     <y>388</y>
+     <width>20</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>c.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label13">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>388</y>
+     <width>405</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Repeat a and b if necessary.</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+  </widget>
+  <widget class="Line" name="line3">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>456</y>
+     <width>565</width>
+     <height>4</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label14">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>480</y>
+     <width>150</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>4. Test</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <bold>true</bold>
+    </font>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="buttonHp0">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>474</y>
+     <width>80</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string notr="true">Hp0</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="buttonHp1">
+   <property name="geometry">
+    <rect>
+     <x>286</x>
+     <y>474</y>
+     <width>80</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string notr="true">Hp1</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="buttonHp2">
+   <property name="geometry">
+    <rect>
+     <x>376</x>
+     <y>474</y>
+     <width>80</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string notr="true">Hp2</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="textTest">
+   <property name="geometry">
+    <rect>
+     <x>196</x>
+     <y>512</y>
+     <width>405</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string />
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+  </widget>
+ </widget>
+ <resources />
+ <connections />
+</ui>
