@@ -2,7 +2,7 @@
 
 # DCC Formsignal Decoder
 
-<img src="Firmware/V2.0/extras/figures/Signal.png" align="right" width="130" hspace="50" alt="Formsignal at Hp1">
+<img src="Firmware/V2.0/extras/figures/Signal-Hp0-Hp1.jpg" align="right" width="220" hspace="30" alt="Formsignal at Hp0 and at Hp1">
 
 DCC accessory decoder for a Formsignal (semaphore signal), for boards with the ATtiny1616 processor. The arms are moved by (AliExpress) mini stepper motors, driven via A4988 stepper drivers.
 
@@ -182,6 +182,10 @@ The software runs on the DCC-Formsignal [decoder board](https://github.com/aikop
 ![PCB - both sides](https://raw.githubusercontent.com/aikopras/DCC-Hardware/main/DCC-Formsignal/V1.1/docs/PCB-ready.jpg)
 
 The motors are the mini stepper motors that are sold by AliExpress and others. The holder and the slider for these motors can be 3D printed; the files are in the [hardware repository](https://github.com/aikopras/DCC-Hardware/tree/main/DCC-Formsignal/3D-print) and on [Printables](https://www.printables.com/model/607339-microsteppers-for-model-train-signals-version-1).
+
+The decoder, the motor and its holder are mounted directly below the signal:
+
+<img src="https://raw.githubusercontent.com/aikopras/DCC-Hardware/main/DCC-Formsignal/V1.1/docs/Signal-with-decoder.jpg" width="450" alt="Decoder and motor below the signal">
 
 [<img src="https://img.youtube.com/vi/WzQ2PCh7Bec/hqdefault.jpg" width="320" alt="Video: micro stepper in action">](https://www.youtube.com/watch?v=WzQ2PCh7Bec)
 

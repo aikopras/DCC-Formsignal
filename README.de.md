@@ -2,7 +2,7 @@
 
 # DCC Formsignal Decoder
 
-<img src="Firmware/V2.0/extras/figures/Signal.png" align="right" width="130" hspace="50" alt="Formsignal bei Hp1">
+<img src="Firmware/V2.0/extras/figures/Signal-Hp0-Hp1.jpg" align="right" width="220" hspace="30" alt="Formsignal in Hp0 und in Hp1">
 
 DCC-Zubehördecoder für ein Formsignal Decoder für den ATtiny1616-Prozessor. Die Signalflügel werden von (AliExpress-)Mini-Schrittmotoren bewegt, die über A4988-Schrittmotortreiber angesteuert werden.
 
@@ -161,7 +161,7 @@ Der Sketch selbst steht im Ordner [Firmware/V2.0/DCC-Formsignal](Firmware/V2.0/D
 
 Dieser Decoder benötigt den TCB1-Timer für die Schrittgenerierung. Die RS-Bus-Bibliothek, die automatisch von der Core-Bibliothek eingebunden wird, auf der dieser Decoder basiert, *beansprucht* den TCB1-Interrupt-Vektor bei Verwendung eines ATtiny1616, obwohl der Decoder die RS-Bus-Pins ausdrücklich als nicht definiert konfiguriert und die Bibliothek dadurch anweist, den TCB1-Timer selbst nicht zu *verwenden*.
 
-Um die RS-Bus-Bibliothek anzuweisen, auch ihren *Anspruch* auf den TCB1-Interrupt-Vektor freizugeben, muss die Zeile `#define RSBUS_USES_SW` in der Datei `RSbusVariants.h` im Verzeichnis der RS-Bus-Bibliothek auskommentiert werden. Ohne diese Änderung bricht die Kompilierung mit einer Fehlermeldung ab.
+Um die RS-Bus-Bibliothek anzuweisen, auch ihren *Anspruch* auf den TCB1-Interrupt-Vektor freizugeben, muss die Zeile `#define RSBUS_USES_SW` in der Datei `RSbusVariants.h` im Verzeichnis der RS-Bus-Bibliothek aktiviert werden (Kommentarzeichen `//` entfernen). Ohne diese Änderung bricht die Kompilierung mit einer Fehlermeldung ab.
 
 ##### UPDI
 
@@ -176,6 +176,10 @@ Die Software läuft auf der [DCC-Formsignal-Decoderplatine](https://github.com/a
 ![PCB - beide Seiten](https://raw.githubusercontent.com/aikopras/DCC-Hardware/main/DCC-Formsignal/V1.1/docs/PCB-ready.jpg)
 
 Die Motoren sind Mini-Schrittmotoren, die von AliExpress und anderen Anbietern verkauft werden. Der Halter und der Schieber für diese Motoren können mit einem 3D-Drucker hergestellt werden; die Dateien stehen im [Hardware-Repository](https://github.com/aikopras/DCC-Hardware/tree/main/DCC-Formsignal/3D-print) und auf [Printables](https://www.printables.com/model/607339-microsteppers-for-model-train-signals-version-1).
+
+Der Decoder, der Motor und der Halter sitzen direkt unter dem Signal:
+
+<img src="https://raw.githubusercontent.com/aikopras/DCC-Hardware/main/DCC-Formsignal/V1.1/docs/Signal-with-decoder.jpg" width="450" alt="Decoder und Motor unter dem Signal">
 
 [<img src="https://img.youtube.com/vi/WzQ2PCh7Bec/hqdefault.jpg" width="320" alt="Video: Microstepper in Aktion">](https://www.youtube.com/watch?v=WzQ2PCh7Bec)
 

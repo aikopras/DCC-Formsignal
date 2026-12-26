@@ -2,7 +2,7 @@
 
 # DCC Armsein-decoder
 
-<img src="Firmware/V2.0/extras/figures/Signal.png" align="right" width="130" hspace="50" alt="Formsignaal in Hp1">
+<img src="Firmware/V2.0/extras/figures/Signal-Hp0-Hp1.jpg" align="right" width="220" hspace="30" alt="Armsein in Hp0 en in Hp1">
 
 DCC Armsein-decoder voor printen met een ATtiny1616-processor. De seinarmen worden bewogen door (AliExpress) mini-stappenmotoren, aangestuurd via A4988-stappendrivers.
 
@@ -180,6 +180,10 @@ De software draait op de [DCC-Armseindecoderprint](https://github.com/aikopras/D
 ![PCB - beide zijden](https://raw.githubusercontent.com/aikopras/DCC-Hardware/main/DCC-Formsignal/V1.1/docs/PCB-ready.jpg)
 
 De motoren zijn de mini-stappenmotoren die door AliExpress en anderen worden verkocht. De houder en de loper voor deze motoren kunnen met een 3D-printer worden gemaakt; de bestanden staan in de [hardware-repository](https://github.com/aikopras/DCC-Hardware/tree/main/DCC-Formsignal/3D-print) en op [Printables](https://www.printables.com/model/607339-microsteppers-for-model-train-signals-version-1).
+
+De decoder, de motor en de houder zitten direct onder het sein:
+
+<img src="https://raw.githubusercontent.com/aikopras/DCC-Hardware/main/DCC-Formsignal/V1.1/docs/Signal-with-decoder.jpg" width="450" alt="Decoder en motor onder het sein">
 
 [<img src="https://img.youtube.com/vi/WzQ2PCh7Bec/hqdefault.jpg" width="320" alt="Video: microstepper in actie">](https://www.youtube.com/watch?v=WzQ2PCh7Bec)
 
